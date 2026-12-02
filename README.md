@@ -1,6 +1,6 @@
 # Awesome-DragGAN 🐉 with stars
 
-[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 545,658 | 🐛 102 | 📅 2026-09-02
+[![Awesome](https://cdn.rawgit.com/sindresorhus/awesome/d7305f38d29fed78fa85652e3a63e154dd8e8829/media/badge.svg)](https://github.com/sindresorhus/awesome) ⭐ 546,377 | 🐛 102 | 📅 2026-09-02
 [![Awesome DragGAN](https://img.shields.io/badge/Awesome-DragGAN-blue)](https://github.com/topics/awesome)
 
 DragGAN has been one of the most popular generative image editing model these days. It provide a brand new way to edit the image by interatively selecting target and source points on the image, giving the greater flexibility to users than existing text-based editing. Though constrainted to generative image manifold currently, the idea of DragGAN should inspired and have inspired a varity of following works.
@@ -49,7 +49,7 @@ June 26 2023
 
 ## Repositories
 
-* [DragGAN](https://github.com/OpenGVLab/DragGAN) ⭐ 4,922 | 🐛 63 | 🌐 Python | 📅 2023-07-17: Unoffficial Implementation by OpenGVLab. [![Star](https://img.shields.io/github/stars/OpenGVLab/DragGAN.svg?style=social\&label=Star)](https://github.com/OpenGVLab/DragGAN) ⭐ 4,922 | 🐛 63 | 🌐 Python | 📅 2023-07-17
+* [DragGAN](https://github.com/OpenGVLab/DragGAN) ⭐ 4,923 | 🐛 63 | 🌐 Python | 📅 2023-07-17: Unoffficial Implementation by OpenGVLab. [![Star](https://img.shields.io/github/stars/OpenGVLab/DragGAN.svg?style=social\&label=Star)](https://github.com/OpenGVLab/DragGAN) ⭐ 4,923 | 🐛 63 | 🌐 Python | 📅 2023-07-17
 * [DragGAN-Windows-GUI](https://github.com/zhaoyun0071/DragGAN-Windows-GUI) ⭐ 567 | 🐛 6 | 📅 2023-07-03: Packaged DragGAN Installtion for Windows.  [![Star](https://img.shields.io/github/stars/zhaoyun0071/DragGAN-Windows-GUI.svg?style=social\&label=Star)](https://github.com/zhaoyun0071/DragGAN-Windows-GUI) ⭐ 567 | 🐛 6 | 📅 2023-07-03
 * [Drag3D](https://github.com/ashawkey/Drag3D) ⭐ 464 | 🐛 1 | 🌐 Python | 📅 2023-06-05: DragGAN meets GET3D for interactive mesh generation and editing. [![Star](https://img.shields.io/github/stars/ashawkey/Drag3D.svg?style=social\&label=Star)](https://github.com/ashawkey/Drag3D) ⭐ 464 | 🐛 1 | 🌐 Python | 📅 2023-06-05
 * [DragGAN](https://github.com/skimai/DragGAN) ⭐ 37 | 🐛 1 | 🌐 Python | 📅 2023-05-27: Unoffficial Implementation by Skim AI Technologies, with a streamlit interface. [![Star](https://img.shields.io/github/stars/skimai/DragGAN.svg?style=social\&label=Star)](https://github.com/skimai/DragGAN) ⭐ 37 | 🐛 1 | 🌐 Python | 📅 2023-05-27
@@ -62,11 +62,11 @@ June 26 2023
 
 ## Pretrained GAN Models
 
-* [Stylegan2](https://github.com/NVlabs/stylegan2) ⭐ 11,183 | 🐛 25 | 🌐 Python | 📅 2024-05-18: Car, Cat, Church, Human Face, Horse
+* [Stylegan2](https://github.com/NVlabs/stylegan2) ⭐ 11,182 | 🐛 25 | 🌐 Python | 📅 2024-05-18: Car, Cat, Church, Human Face, Horse
 * [StyleGAN2-Ada](https://github.com/NVlabs/stylegan2-ada-pytorch) ⭐ 4,490 | 🐛 201 | 🌐 Python | 📅 2024-05-10: Cat, Dog, Wild, Human Face, Painting Face, Brecahad
 * [StyleGAN-Human](https://github.com/stylegan-human/StyleGAN-Human) ⭐ 1,192 | 🐛 27 | 🌐 Python | 📅 2025-01-26: Human
 * [Self-Distilled-StyleGAN](https://github.com/self-distilled-stylegan/self-distilled-internet-photos) ⭐ 242 | 🐛 6 | 🌐 Python | 📅 2022-04-05: Bicycle, Dog, Elephant, Giraffe, Horse, Lion, Parrot
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
